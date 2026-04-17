@@ -1,0 +1,31 @@
+ body {
+  margin: 0;
+  font-family: Arial;
+  background: #eef2f7;
+}
+
+.container {
+  max-width: 400px;
+  margin: 50px auto;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.header {
+  background: #002b5c;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.logo {
+  width: 70px;
+  margin-bottom: 10px;
+}
+
+#result {
+  padding: 20px;
+  font-size: 16px;
+}
